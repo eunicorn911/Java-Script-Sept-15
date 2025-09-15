@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Part 3</h2>
+    <script>
+        function lateFee(daysLate) {
+            return daysLate * 2;
+        }
+
+        let fee = lateFee(5);
+        console.log(fee);
+
+        function isOverdue(daysBorrowed) {
+            return daysBorrowed > 14;
+        }
+
+        console.log(isOverdue(10));
+        console.log(isOverdue(20));
+    </script>
+</body>
+</html>

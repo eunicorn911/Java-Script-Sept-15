@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Part 4</h2>
+    <script>
+        function multiplyPages(pagesPerDay, days) {
+            return pagesPerDay * days;
+        }
+
+        function readingProgress(pagesPerDay, days) {
+            let totalPages = multiplyPages(pagesPerDay, days) + 15;
+            return totalPages;
+        }
+
+        console.log(readingProgress(30, 5));
+    </script>
+</body>
+</html>

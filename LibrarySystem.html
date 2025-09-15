@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Functions</title>
+</head>
+<body>
+    <h2>Library Functions</h2>
+    <h3>Part 1 - 6</h3>
+    <script>
+        //Part 1
+        console.log("--Part 1");
+        function welcomeLibrary() {
+            console.log("Welcome to the Library!");
+        }
+
+        function booksInShelf() {
+            let fiction = 10;
+            let nonFiction = 7;
+            console.log(fiction + nonFiction);
+        }
+
+        welcomeLibrary();
+        booksInShelf();
+
+
+        //Part 2 
+        console.log("--Part 2");
+        function borrowBook(title, days) {
+            console.log(`Borrowed ${title} for ${days} days.`);
+        }
+
+        borrowBook("Harry Potter", 7);
+        borrowBook("1984", 14);
+        borrowBook("The Great Gatsby", 5);
+
+        function borrowBook(title = "Untitled Book", days) {
+            console.log(`Borrowed ${title} for ${days} days.`);
+        }
+
+
+        //Part 3 
+        console.log("--Part 3");
+        function lateFee(daysLate) {
+            return daysLate * 2;
+        }
+
+        let fee = lateFee(5);
+        console.log(fee);
+
+        function isOverdue(daysBorrowed) {
+            return daysBorrowed > 14;
+        }
+
+        console.log(isOverdue(10));
+        console.log(isOverdue(20));
+
+
+        //Part 4 
+        console.log("--Part 4");
+        function multiplyPages(pagesPerDay, days) {
+            return pagesPerDay * days;
+        }
+
+        function readingProgress(pagesPerDay, days) {
+            let totalPages = multiplyPages(pagesPerDay, days) + 15;
+            return totalPages;
+        }
+
+        console.log(readingProgress(30, 5));
+
+
+        //Part 5 
+        console.log("--Part 5");
+        let libraryName = "City Library";
+
+        function printLibrary() {
+            console.log(libraryName);
+            let section = "History";
+            console.log(section);
+        }
+
+        printLibrary();
+
+
+        //Part 6
+        console.log("--Part 6");
+        console.log(libraryType);
+        var libraryType = "Public Library";
+    </script>
+</body>
+</html>
